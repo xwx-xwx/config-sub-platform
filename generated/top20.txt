@@ -1,2 +1,2 @@
-# 2026-11-30 10:00 | speed B/s | latency s | protocol | name | link
+# 2026-12-01 03:59 | speed B/s | latency s | protocol | name | link
 # ------------------------------------------------------------
